@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@300;400;600;700&display=swap" rel="stylesheet">
+<title>Lucas e Miguel Six Seven</title>
+</head>
+<body>
+<main>
+
+<div class="passo ativo" id="passo-0">
+    <img src="cidade.jpg" alt="">
+    <p>
+        A cidade não caiu de uma vez. Primeiro, a luz acabou. Depois, a internet.
+        Em poucos dias, o caos tomou conta das ruas. Mercados vazios, carros queimados
+        e pessoas desesperadas corriam sem direção.
+        <br><br>
+        Lucas e Miguel Six Seven observam tudo de cima de um prédio abandonado.
+        Grupos estranhos dominam os bairros e ninguém parece estar no controle.
+        Miguel fala sobre um abrigo secreto sob o antigo hospital.
+        É arriscado, mas pode ser a única esperança de sobreviver.
+    </p>
+    <button class="btn-proximo" data-proximo="1">Descer agora</button>
+    <button class="btn-proximo" data-proximo="2">Esperar escurecer</button>
+    <button class="btn-proximo" data-proximo="3">Explorar o prédio</button>
+</div>
+
+<div class="passo" id="passo-1">
+    <p>Eles correm pela escada e ouvem gente entrando no prédio.</p>
+    <button data-proximo="4" class="btn-proximo">Ir pelos becos</button>
+    <button data-proximo="5" class="btn-proximo">Correr pela rua</button>
+</div>
+
+<div class="passo" id="passo-2">
+    <img src="noite.jpg" alt="">
+    <p>Fica escuro. Agora é mais fácil se esconder… ou se perder.</p>
+    <button data-proximo="1" class="btn-proximo">Descer agora</button>
+    <button data-proximo="6" class="btn-proximo">Dormir</button>
+</div>
+
+<div class="passo" id="passo-3">
+    <p>Eles encontram comida, mas ouvem passos.</p>
+    <button data-proximo="1" class="btn-proximo">Fugir</button>
+    <button data-proximo="7" class="btn-proximo">Ir à laje</button>
+</div>
+
+<div class="passo" id="passo-4">
+    <img src="beco.jpg"">
+    <p>Becos escuros… qualquer passo pode ser o último.</p>
+    <button data-proximo="8" class="btn-proximo">Entrar no mercado</button>
+    <button data-proximo="9" class="btn-proximo">Entrar em um carro</button>
+</div>
+
+<div class="passo" id="passo-5">
+    <p>Rua cheia de inimigos.</p>
+    <button data-proximo="9" class="btn-proximo">Carro</button>
+    <button data-proximo="10" class="btn-proximo">Posto</button>
+</div>
+
+<div class="passo" id="passo-6">
+    <img src="gameover.jpg" alt="">
+    <p>Acordam cercados. Fim de jogo.</p>
+    <button data-proximo="0" class="btn-proximo">Recomeçar</button>
+</div>
+
+<div class="passo" id="passo-7">
+    <img src="lage.jpg" alt="">
+    <p>Do alto, o hospital aparece no horizonte.</p>
+    <button data-proximo="4" class="btn-proximo">Beco</button>
+    <button data-proximo="5" class="btn-proximo">Avenida</button>
+</div>
+
+<div class="passo" id="passo-8">
+    <img src="mercado.jpg" alt="">
+    <p>Acham remédios.</p>
+    <button data-proximo="11" class="btn-proximo">Hospital</button>
+    <button data-proximo="12" class="btn-proximo">Procurar mais</button>
+</div>
+
+<div class="passo" id="passo-9">
+    <p>O alarme dispara.</p>
+    <button data-proximo="13" class="btn-proximo">Correr</button>
+    <button data-proximo="4" class="btn-proximo">Voltar</button>
+</div>
+
+<div class="passo" id="passo-10">
+    
+    <p>Combustível encontrado.</p>
+    <button data-proximo="11" class="btn-proximo">Ir ao hospital</button>
+    <button data-proximo="5" class="btn-proximo">Voltar</button>
+</div>
+
+<div class="passo" id="passo-11">
+    <p>O hospital está à frente.</p>
+    <button data-proximo="14" class="btn-proximo">Fundo</button>
+    <button data-proximo="15" class="btn-proximo">Frente</button>
+</div>
+
+<div class="passo" id="passo-12">
+    <img src="gameover.jpg" alt="">
+    <p>Emboscada.</p>
+    <button data-proximo="0" class="btn-proximo">Recomeçar</button>
+</div>
+
+<div class="passo" id="passo-13">
+    <img src="gameover.jpg" alt="">
+    <p>Foram vistos.</p>
+    <button data-proximo="0" class="btn-proximo">Recomeçar</button>
+</div>
+
+<div class="passo" id="passo-14">>
+    <img src="vitória.jpg" alt="">
+    <p>Abrigo seguro. Eles sobreviveram.</p>
+</div>
+
+<div class="passo" id="passo-15">
+    <img src="gameover.jpg" alt="">
+    <p>Era uma armadilha.</p>
+    <button data-proximo="0" class="btn-proximo">Tentar novamente</button>
+</div>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
